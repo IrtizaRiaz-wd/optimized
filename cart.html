@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Basket - Bakerz Bite Bakery</title>
+<meta content="Review the items in your Bakerz Bite shopping basket before continuing to checkout." name="description"/>
+<link href="assets/images/favicon.png" rel="icon" type="image/png"/>
+<link href="favicon.ico" rel="shortcut icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/animations.css" rel="stylesheet"/>
+<link href="css/pages.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/site-features.css" rel="stylesheet"/>
+<link href="https://irtizariaz-wd.github.io/bakerz-Bite/cart.html" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://irtizariaz-wd.github.io/bakerz-Bite/cart.html#webpage", "url": "https://irtizariaz-wd.github.io/bakerz-Bite/cart.html", "name": "Your Basket - Bakerz Bite Bakery", "description": "Review the items in your Bakerz Bite shopping basket before continuing to checkout.", "isPartOf": {"@id": "https://irtizariaz-wd.github.io/bakerz-Bite/#website"}}]}</script><meta content="noindex, nofollow" name="robots"/></head>
+<body>
+<div id="readingProgressBar"></div>
+<!-- Navigation Bar -->
+<header class="bakerz-navbar">
+<div class="container-custom d-flex align-items-center justify-content-between">
+<a aria-label="Bakerz Bite Homepage" class="navbar-brand-logo" href="index.html">
+<img alt="Bakerz Bite Logo" height="52" src="assets/images/bakerz-bite-logo.webp"/>
+</a>
+<nav class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+<a class="nav-link-bb" href="index.html">Home</a>
+<a class="nav-link-bb" href="menu.html">Explore Menu</a>
+<a class="nav-link-bb" href="about.html">About Us</a>
+<a class="nav-link-bb" href="cake-studio.html">Cake Studio</a>
+<a class="nav-link-bb" href="gallery.html">Gallery</a>
+<a class="nav-link-bb" href="offers.html">Offers</a>
+<a class="nav-link-bb" href="contact.html">Contact</a>
+</nav>
+<div class="d-flex align-items-center gap-2">
+<a aria-label="Account" class="nav-action-btn" href="login.html"><i class="bi bi-person"></i></a>
+<a class="btn btn-bb btn-bb-outline btn-bb-sm" href="menu.html">Continue Shopping</a>
+</div>
+</div>
+</header>
+<!-- Cart Page Content -->
+<main class="py-5 bg-white">
+<div class="container-custom">
+<h1 class="display-5 fw-bold brand-font mb-4">Your Shopping Basket</h1>
+<div class="row g-4" id="cartPageLayout">
+<!-- Left: Items List -->
+<div class="col-lg-8">
+<div class="clay-card p-4">
+<div id="cartPageItemsList">
+<!-- Dynamically rendered -->
+</div>
+</div>
+</div>
+<!-- Right: Summary & Checkout Button -->
+<div class="col-lg-4">
+<div class="clay-card p-4" style="background: var(--bb-cream);">
+<h2 class="brand-font mb-3">Order Summary</h2>
+<div id="cartPageSummaryDetails">
+<!-- Dynamically rendered -->
+</div>
+<form class="my-3 bb-promo-form" onsubmit="applyCartPagePromo(); return false;">
+<label class="small fw-bold text-muted mb-1" for="cartPagePromoInput">Have a promo voucher?</label>
+<div class="d-flex gap-2">
+<input aria-describedby="cartPagePromoInputFeedback" autocapitalize="characters" autocomplete="off" class="form-control form-control-bb small" id="cartPagePromoInput" maxlength="32" placeholder="e.g. SWEET10" spellcheck="false" type="text"/>
+<button class="btn btn-bb btn-bb-yellow btn-bb-sm" type="submit">Apply</button>
+</div>
+<div class="small mt-1" id="cartPagePromoInputFeedback" role="status"></div>
+<button class="btn btn-link text-muted btn-sm p-0 mt-1" onclick="BakerzCart.removePromo('cartPagePromoInput'); renderFullCartPage()" type="button">Remove applied code</button>
+</form>
+<a class="btn btn-bb btn-bb-primary w-100 py-3 mt-2" href="checkout.html" id="proceedToCheckoutBtn">
+                Proceed to Checkout <i class="bi bi-arrow-right"></i>
+</a>
+<div class="text-center mt-3">
+<small class="text-muted"><i class="bi bi-shield-check text-success"></i> 100% Satisfaction Guaranteed</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bakerz-footer">
+<div class="container-custom text-center text-white-50 small">
+<a class="d-inline-block mb-3" href="index.html">
+<img alt="Bakerz Bite Logo" decoding="async" height="52" loading="lazy" src="assets/images/bakerz-bite-logo.webp"/>
+</a>
+<p class="mb-0">Bakerz Bite Patisserie · Handcrafted Daily · Karachi Flagship</p>
+</div>
+</footer>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/main.js"></script>
+<script>
+      function renderFullCartPage() {
+        const items = BakerzCart.getItems();
+        const summary = BakerzCart.getSummary();
+        const listContainer = document.getElementById('cartPageItemsList');
+        const summaryContainer = document.getElementById('cartPageSummaryDetails');
+        const checkoutBtn = document.getElementById('proceedToCheckoutBtn');
+
+        if (!listContainer || !summaryContainer) return;
+
+        if (items.length === 0) {
+          listContainer.innerHTML = `
+            <div class="text-center py-5">
+              <div style="font-size: 4rem;" class="anim-float">🧁</div>
+              <h3 class="brand-font mt-3">Your Basket is Empty</h3>
+              <p class="text-muted">Explore our delicious freshly baked bread, cakes, and croissants!</p>
+              <a href="menu.html" class="btn btn-bb btn-bb-pink mt-2">Explore Sweet Menu</a>
+            </div>
+          `;
+          summaryContainer.innerHTML = '<p class="text-muted small">No items to calculate.</p>';
+          if (checkoutBtn) checkoutBtn.classList.add('disabled');
+          return;
+        }
+
+        if (checkoutBtn) checkoutBtn.classList.remove('disabled');
+
+        const escape = BakerzCart.escapeHtml || (s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'));
+
+        let html = '';
+        items.forEach((item, index) => {
+          const safeName = escape(item.name);
+          const safeNotes = escape(item.notes);
+          html += `
+            <div class="d-flex flex-wrap gap-3 align-items-center justify-content-between p-3 mb-2 bg-light rounded-3 border">
+              <div class="d-flex align-items-center gap-3" style="flex: 1 1 220px; min-width: 0;">
+                <div class="cart-item-img position-relative overflow-hidden ${item.placeholderBg || 'placeholder-bg-cake'}" style="width: 58px; height: 58px; border-radius: 12px; flex-shrink: 0; background: var(--bb-cream);">
+                  <img loading="lazy" decoding="async" src="${item.imageAsset || ''}" alt="${safeName}" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';" />
+                  <span style="display: ${item.imageAsset ? 'none' : 'flex'}; width: 100%; height: 100%; align-items: center; justify-content: center; font-size: 1.6rem;">${item.icon || '🧁'}</span>
+                </div>
+                <div style="min-width: 0;">
+                  <h6 class="mb-0 brand-font">${safeName}</h6>
+                  <div class="small text-muted">Rs. ${Number(item.price || 0).toLocaleString()} each</div>
+                  ${item.notes ? `<div class="badge bg-white text-dark border small mt-1 text-wrap text-start font-monospace" style="font-size: 0.72rem;">${safeNotes}</div>` : ''}
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <div class="d-flex align-items-center gap-1">
+                  <button type="button" class="cart-qty-btn" data-cart-page-action="dec" data-item-index="${index}">-</button>
+                  <span class="px-2 fw-bold">${item.quantity}</span>
+                  <button type="button" class="cart-qty-btn" data-cart-page-action="inc" data-item-index="${index}">+</button>
+                </div>
+                <div class="fw-bold brand-font text-danger" style="min-width: 90px; text-align: right;">
+                  Rs. ${(item.price * item.quantity).toLocaleString()}
+                </div>
+                <button type="button" class="btn btn-link text-danger p-0" aria-label="Remove item" data-cart-page-action="remove" data-item-index="${index}">
+                  <i class="bi bi-trash3"></i>
+                </button>
+              </div>
+            </div>
+          `;
+        });
+        listContainer.innerHTML = html;
+
+        if (!listContainer._boundPageDelegation) {
+          listContainer.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-cart-page-action]');
+            if (!btn) return;
+            const action = btn.getAttribute('data-cart-page-action');
+            const idx = parseInt(btn.getAttribute('data-item-index'), 10);
+            const currentItems = BakerzCart.getItems();
+            if (isNaN(idx) || !currentItems[idx]) return;
+
+            if (action === 'dec') {
+              BakerzCart.updateQuantityByIndex(idx, currentItems[idx].quantity - 1);
+            } else if (action === 'inc') {
+              BakerzCart.updateQuantityByIndex(idx, currentItems[idx].quantity + 1);
+            } else if (action === 'remove') {
+              BakerzCart.removeItemByIndex(idx);
+            }
+            renderFullCartPage();
+          });
+          listContainer._boundPageDelegation = true;
+        }
+
+        summaryContainer.innerHTML = `
+          <div class="d-flex justify-content-between mb-2">
+            <span class="text-muted">Subtotal:</span>
+            <span class="fw-bold">Rs. ${summary.subtotal.toLocaleString()}</span>
+          </div>
+          ${summary.discount > 0 ? `
+            <div class="d-flex justify-content-between mb-2 text-success">
+              <span>Voucher Discount (${escape(summary.promo)}):</span>
+              <span>- Rs. ${summary.discount.toLocaleString()}</span>
+            </div>
+          ` : ''}
+          <div class="d-flex justify-content-between mb-2">
+            <span class="text-muted">Delivery:</span>
+            <span>${summary.deliveryFee === 0 ? '<span class="badge bg-success text-white">FREE</span>' : 'Rs. ' + summary.deliveryFee}</span>
+          </div>
+          <div class="border-top pt-2 d-flex justify-content-between align-items-center mb-3">
+            <span class="fw-bold brand-font fs-5">Total:</span>
+            <span class="fw-bold brand-font text-danger fs-4">Rs. ${summary.total.toLocaleString()}</span>
+          </div>
+          <div class="p-2 rounded bg-warning-subtle text-dark small mb-3">
+            <i class="bi bi-stars text-warning"></i> You will earn <strong>${summary.points}</strong> Sweet Loyalty points on this order!
+          </div>
+        `;
+      }
+
+      function applyCartPagePromo() {
+        if (BakerzCart.applyPromo('cartPagePromoInput')) renderFullCartPage();
+      }
+
+      document.addEventListener('DOMContentLoaded', renderFullCartPage);
+    </script>
+<script src="js/site-features.js"></script>
+</body>
+</html>

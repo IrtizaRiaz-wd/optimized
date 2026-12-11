@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://irtizariaz-wd.github.io/bakerz-Bite/sitemap.xml

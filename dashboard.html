@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Dashboard - Bakerz Bite Bakery</title>
+<meta content="View your Bakerz Bite customer dashboard, saved cake designs, wishlist and order information." name="description"/>
+<link href="assets/images/favicon.png" rel="icon" type="image/png"/>
+<link href="favicon.ico" rel="shortcut icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/animations.css" rel="stylesheet"/>
+<link href="css/pages.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/site-features.css" rel="stylesheet"/>
+<link href="https://irtizariaz-wd.github.io/bakerz-Bite/dashboard.html" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://irtizariaz-wd.github.io/bakerz-Bite/dashboard.html#webpage", "url": "https://irtizariaz-wd.github.io/bakerz-Bite/dashboard.html", "name": "Customer Dashboard - Bakerz Bite Bakery", "description": "View your Bakerz Bite customer dashboard, saved cake designs, wishlist and order information.", "isPartOf": {"@id": "https://irtizariaz-wd.github.io/bakerz-Bite/#website"}}]}</script><meta content="noindex, nofollow" name="robots"/></head>
+<body>
+<!-- Navigation Bar -->
+<header class="bakerz-navbar">
+<div class="container-custom d-flex align-items-center justify-content-between">
+<a aria-label="Bakerz Bite Homepage" class="navbar-brand-logo" href="index.html">
+<img alt="Bakerz Bite Logo" height="52" src="assets/images/bakerz-bite-logo.webp"/>
+</a>
+<nav class="d-none d-lg-flex align-items-center gap-1 navbar-nav-desktop">
+<a class="nav-link-bb" href="index.html">Home</a>
+<a class="nav-link-bb" href="menu.html">Explore Menu</a>
+<a class="nav-link-bb" href="about.html">About Us</a>
+<a class="nav-link-bb" href="cake-studio.html">Cake Studio</a>
+<a class="nav-link-bb" href="gallery.html">Gallery</a>
+<a class="nav-link-bb" href="offers.html">Offers</a>
+<a class="nav-link-bb" href="contact.html">Contact</a>
+</nav>
+<div class="d-flex align-items-center gap-2">
+<button aria-label="Cart" class="nav-action-btn position-relative cart-drawer-trigger">
+<i class="bi bi-basket3"></i>
+<span class="badge-pill-count cart-count-badge" style="display: none;">0</span>
+</button>
+<a class="btn btn-bb btn-bb-primary btn-bb-sm" href="menu.html">Order More</a>
+</div>
+</div>
+</header>
+<main class="py-5" style="background-color: var(--bb-cream);">
+<div class="container-custom">
+<!-- User Welcome Banner -->
+<div class="clay-card p-4 mb-4" style="background: white;">
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3">
+<div class="stat-icon" style="background: var(--bb-strawberry-soft); font-size: 2.2rem;">👩‍🍳</div>
+<div>
+<h1 class="brand-font mb-0">Hello, <span class="profile-name-display">Ayesha Khan</span>!</h1>
+<span class="text-muted small profile-email-display">ayesha.khan@example.com</span>
+<span class="badge bg-warning text-dark ms-2 rounded-pill profile-tier-display">Silver Tier</span>
+</div>
+</div>
+<div>
+<span class="badge bg-light text-dark border p-2 text-wrap text-start">
+<i class="bi bi-info-circle text-primary me-1"></i> Demo Customer Dashboard (Stored Locally)
+              </span>
+</div>
+</div>
+</div>
+<div class="row g-4">
+<!-- Left Column: Loyalty & Stats -->
+<div class="col-lg-4">
+<!-- Sweet Loyalty Card -->
+<div class="clay-card p-4 mb-4" style="background: white;">
+<h2 class="brand-font mb-2">Sweet Loyalty Rewards</h2>
+<div class="d-flex justify-content-between align-items-baseline mb-1">
+<span class="text-muted small">Current Balance:</span>
+<span class="fs-4 fw-bold text-danger brand-font"><span class="profile-points-display">380</span> pts</span>
+</div>
+<!-- Progress bar -->
+<div class="loyalty-progress-track">
+<div class="loyalty-progress-fill" id="loyaltyProgressBar" style="width: 76%;"></div>
+</div>
+<div class="d-flex justify-content-between small text-muted mb-3">
+<span>Silver Tier</span>
+<span><span id="pointsToNextTier">120</span> pts to Gold Tier</span>
+</div>
+<div class="p-3 bg-light rounded-3 border small mb-3">
+<div class="fw-bold mb-1">✨ Silver Tier Perks:</div>
+<ul class="mb-0 ps-3">
+<li>Free artisanal birthday pastry box</li>
+<li>Early access to weekend specials</li>
+<li>Double points on celebration cakes</li>
+</ul>
+</div>
+<button class="btn btn-bb btn-bb-yellow btn-bb-sm w-100" onclick="BakerzToasts.show('Free birthday macaron voucher unlocked for demo!', 'success', '🎁')">
+                Redeem Reward Voucher
+              </button>
+</div>
+<!-- Profile Settings -->
+<div class="clay-card p-4" style="background: white;">
+<h2 class="brand-font mb-3">Profile &amp; Preferences</h2>
+<div class="mb-3">
+<label class="form-label small fw-bold" for="prefFavoriteItem">Favorite Bakery Item:</label>
+<input class="form-control form-control-bb" id="prefFavoriteItem" type="text" value="French Baguette &amp; Fresh Cream Cake"/>
+</div>
+<div class="mb-3">
+<label class="form-label small fw-bold" for="prefDeliveryAddress">Delivery Address Shortcut:</label>
+<input class="form-control form-control-bb" id="prefDeliveryAddress" type="text" value="House 42, Street 8, North Nazimabad, Karachi"/>
+</div>
+<div class="form-check form-switch small mb-3">
+<input checked="" class="form-check-input" id="smsNotifSwitch" type="checkbox"/>
+<label class="form-check-label" for="smsNotifSwitch">SMS Fresh Batch Alerts</label>
+</div>
+<button class="btn btn-bb btn-bb-outline btn-bb-sm w-100" onclick="BakerzToasts.show('Preferences updated locally', 'success', '💾')">
+                Save Preferences
+              </button>
+</div>
+</div>
+<!-- Right Column: Orders & Saved Cakes -->
+<div class="col-lg-8">
+<!-- Recent Orders Section -->
+<div class="clay-card p-4 mb-4" style="background: white;">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<h2 class="brand-font mb-0">Recent Demo Orders</h2>
+<a class="btn btn-bb btn-bb-primary btn-bb-sm" href="menu.html">Order Again</a>
+</div>
+<div id="dashboardOrdersList">
+<!-- Dynamically rendered -->
+</div>
+</div>
+<!-- Saved Cake Designs from Cake Studio -->
+<div class="clay-card p-4 mb-4" style="background: white;">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<h2 class="brand-font mb-0">Saved Cake Studio Designs</h2>
+<a class="small fw-bold text-danger text-decoration-none" href="cake-studio.html">+ Create New Cake</a>
+</div>
+<div id="dashboardSavedCakes">
+<!-- Dynamically rendered -->
+</div>
+</div>
+<!-- Wishlist Preview -->
+<div class="clay-card p-4" id="wishlist" style="background: white;">
+<h2 class="brand-font mb-3">Saved To Wishlist</h2>
+<div id="dashboardWishlistList">
+<!-- Dynamically rendered -->
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bakerz-footer">
+<div class="container-custom text-center text-white-50 small">
+<a class="d-inline-block mb-3" href="index.html">
+<img alt="Bakerz Bite Logo" decoding="async" height="52" loading="lazy" src="assets/images/bakerz-bite-logo.webp"/>
+</a>
+<p class="mb-0">Bakerz Bite Patisserie · Handcrafted Daily · Karachi Flagship</p>
+</div>
+</footer>
+<!-- Cart Drawer -->
+<div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+<div class="cart-drawer-header">
+<div class="brand-font mb-0"><i class="bi bi-basket3-fill text-danger me-2"></i>Your Sweet Basket</div>
+<button aria-label="Close basket" class="btn-close" id="cartDrawerCloseBtn" type="button"></button>
+</div>
+<div class="cart-drawer-body" id="cartDrawerItems"></div>
+<div class="cart-drawer-footer" id="cartDrawerSummary"></div>
+</div>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/wishlist.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/main.js"></script>
+<script src="js/site-features.js"></script>
+</body>
+</html>

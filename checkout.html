@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - Bakerz Bite Bakery</title>
+<meta content="Complete your Bakerz Bite bakery order and provide your delivery details for Karachi." name="description"/>
+<link href="assets/images/favicon.png" rel="icon" type="image/png"/>
+<link href="favicon.ico" rel="shortcut icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/animations.css" rel="stylesheet"/>
+<link href="css/pages.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/site-features.css" rel="stylesheet"/>
+<link href="https://irtizariaz-wd.github.io/bakerz-Bite/checkout.html" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://irtizariaz-wd.github.io/bakerz-Bite/checkout.html#webpage", "url": "https://irtizariaz-wd.github.io/bakerz-Bite/checkout.html", "name": "Checkout - Bakerz Bite Bakery", "description": "Complete your Bakerz Bite bakery order and provide your delivery details for Karachi.", "isPartOf": {"@id": "https://irtizariaz-wd.github.io/bakerz-Bite/#website"}}]}</script><meta content="noindex, nofollow" name="robots"/></head>
+<body>
+<!-- Top Bar -->
+<header class="bakerz-navbar">
+<div class="container-custom d-flex align-items-center justify-content-between">
+<a aria-label="Bakerz Bite Homepage" class="navbar-brand-logo" href="index.html">
+<img alt="Bakerz Bite Logo" height="52" src="assets/images/bakerz-bite-logo.webp"/>
+</a>
+<div class="d-flex align-items-center gap-2">
+<span class="badge bg-success bg-opacity-75 text-white px-3 py-1 rounded-pill"><i class="bi bi-shield-lock-fill me-1"></i>Secure Checkout</span>
+<a class="btn btn-bb btn-bb-outline btn-bb-sm" href="cart.html">Back to Basket</a>
+</div>
+</div>
+</header>
+<main class="py-5 bg-white">
+<div class="container-custom">
+<h1 class="display-5 fw-bold brand-font mb-4">Complete Your Order</h1>
+<div class="row g-5">
+<!-- Checkout Form -->
+<div class="col-lg-7">
+<div class="clay-card p-4 p-md-5">
+<h2 class="brand-font mb-3">1. Delivery Address &amp; Contact</h2>
+<form id="checkoutOrderForm">
+<div class="row g-3 mb-4">
+<div class="col-md-6">
+<label class="form-label small fw-bold" for="checkoutFullName">Full Name *</label>
+<input autocomplete="name" class="form-control form-control-bb" id="checkoutFullName" name="fullname" placeholder="e.g. Ayesha Khan" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label small fw-bold" for="checkoutPhone">Phone Number (For Delivery Rider) *</label>
+<input autocomplete="tel" class="form-control form-control-bb" id="checkoutPhone" name="phone" placeholder="e.g. 0300 1234567" required="" type="tel"/>
+</div>
+<div class="col-12">
+<label class="form-label small fw-bold" for="checkoutEmail">Email Address</label>
+<input autocomplete="email" class="form-control form-control-bb" id="checkoutEmail" name="email" placeholder="e.g. ayesha@example.com" type="email"/>
+</div>
+<div class="col-12">
+<label class="form-label small fw-bold" for="checkoutAddress">Complete Street Address *</label>
+<textarea autocomplete="street-address" class="form-control form-control-bb" id="checkoutAddress" name="address" placeholder="House/Flat number, Street name, Sector/Phase, Landmark..." required="" rows="3"></textarea>
+</div>
+<div class="col-md-6">
+<label class="form-label small fw-bold" for="checkoutCity">Delivery Region / City *</label>
+<select class="form-select form-select-bb" id="checkoutCity" name="city">
+<option selected="" value="Karachi - North Nazimabad (Flagship 30-min Dispatch)">Karachi - North Nazimabad (Flagship 30-min Dispatch)</option>
+<option value="Karachi - DHA &amp; Clifton">Karachi - DHA &amp; Clifton</option>
+<option value="Karachi - Gulshan-e-Iqbal &amp; PECHS">Karachi - Gulshan-e-Iqbal &amp; PECHS</option>
+<option value="Islamabad / Rawalpindi (Courier Box)">Islamabad / Rawalpindi (Courier Box)</option>
+<option value="Other Regional Location">Other Regional Location</option>
+</select>
+</div>
+<div class="col-md-6">
+<label class="form-label small fw-bold" for="checkoutTimeslot">Preferred Delivery Slot</label>
+<select class="form-select form-select-bb" id="checkoutTimeslot" name="timeslot">
+<option>Morning (9:00 AM – 12:00 PM)</option>
+<option selected="">Afternoon (2:00 PM – 5:00 PM)</option>
+<option>Evening (6:00 PM – 9:00 PM)</option>
+</select>
+</div>
+<div class="col-12">
+<label class="form-label small fw-bold" for="checkoutOrderNotes">Order Notes / Cake Inscription Confirmation</label>
+<input class="form-control form-control-bb" id="checkoutOrderNotes" name="orderNotes" placeholder="e.g. Please include extra birthday candles!" type="text"/>
+</div>
+</div>
+<h2 class="brand-font mb-3">2. Payment Method</h2>
+<div class="d-flex flex-column gap-2 mb-4">
+<label class="p-3 border rounded-3 bg-light d-flex align-items-center gap-3 cursor-pointer">
+<input checked="" name="paymentMethod" type="radio" value="Cash on Delivery"/>
+<div>
+<span class="fw-bold d-block">Cash on Delivery (COD)</span>
+<small class="text-muted">Pay the delivery rider when your fresh warm bakery box arrives.</small>
+</div>
+</label>
+<label class="p-3 border rounded-3 bg-white d-flex align-items-center gap-3 cursor-pointer">
+<input name="paymentMethod" type="radio" value="Demo Digital Card"/>
+<div>
+<span class="fw-bold d-block">Credit / Debit Card (Demo)</span>
+<small class="text-muted">Frontend demonstration only. No real payment charged.</small>
+</div>
+</label>
+<label class="p-3 border rounded-3 bg-white d-flex align-items-center gap-3 cursor-pointer">
+<input name="paymentMethod" type="radio" value="EasyPaisa / JazzCash"/>
+<div>
+<span class="fw-bold d-block">EasyPaisa / JazzCash (Demo)</span>
+<small class="text-muted">Simulate mobile wallet transfer.</small>
+</div>
+</label>
+</div>
+<button class="btn btn-bb btn-bb-primary w-100 py-3 fs-5" type="submit">
+                  Confirm &amp; Place Order <i class="bi bi-bag-check-fill ms-2"></i>
+</button>
+</form>
+</div>
+</div>
+<!-- Order Summary Column -->
+<div class="col-lg-5">
+<div class="clay-card p-4" style="background: var(--bb-cream);">
+<h2 class="brand-font mb-3">Review Your Delights</h2>
+<div class="mb-3" id="checkoutItemsList">
+<!-- Dynamically rendered -->
+</div>
+<div class="border-top pt-3" id="checkoutSummaryCalculation">
+<!-- Dynamically rendered -->
+</div>
+<div class="border-top pt-3 mt-3">
+<label class="small fw-bold" for="checkoutPromoInput">Have a coupon code?</label>
+<form class="bb-promo-form mt-1" onsubmit="applyCheckoutPromo(); return false;">
+<div class="d-flex gap-2">
+<input aria-describedby="checkoutPromoInputFeedback" autocapitalize="characters" autocomplete="off" class="form-control form-control-bb small" id="checkoutPromoInput" maxlength="32" placeholder="e.g. SWEET10" spellcheck="false" type="text"/>
+<button class="btn btn-bb btn-bb-yellow btn-bb-sm" type="submit">Apply</button>
+</div>
+<div class="small mt-1" id="checkoutPromoInputFeedback" role="status"></div>
+<button class="btn btn-link text-muted btn-sm p-0 mt-1" onclick="removeCheckoutPromo()" type="button">Remove applied code</button>
+</form>
+<div class="mt-3">
+<div class="small fw-bold mb-2"><i class="bi bi-tags-fill text-danger me-1"></i>Coupons you're eligible for</div>
+<div class="d-flex flex-wrap gap-2" id="checkoutEligibleCoupons"></div>
+<div class="small text-muted mt-2" id="checkoutLockedCouponsNote"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- ORDER CONFIRMATION MODAL -->
+<div aria-hidden="true" class="modal fade" id="orderConfirmationModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content bb-modal-content text-center p-4 position-relative">
+<button aria-label="Close order confirmation" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" type="button"></button>
+<div class="anim-float" style="font-size: 4rem;">🎉</div>
+<h3 class="brand-font mt-2">Order Confirmed!</h3>
+<p class="text-muted small">Your demonstration order has been sent straight to our bakery ovens.</p>
+<div class="p-3 bg-light rounded-3 border mb-3 text-start">
+<div class="d-flex justify-content-between mb-1">
+<span class="text-muted small">Order ID:</span>
+<span class="fw-bold font-monospace text-danger" id="confirmationOrderId">#BB-109284</span>
+</div>
+<div class="d-flex justify-content-between mb-1">
+<span class="text-muted small">Delivery Slot:</span>
+<span class="fw-bold text-success" id="confirmationDeliverySlot">35–45 Minutes</span>
+</div>
+<div class="d-flex justify-content-between">
+<span class="text-muted small">Total Due on Delivery:</span>
+<span class="fw-bold text-dark" id="confirmationOrderTotal">Rs. 0</span>
+</div>
+</div>
+<a class="btn btn-bb btn-bb-primary w-100 mb-2" href="dashboard.html">View in Customer Dashboard</a>
+<a class="btn btn-bb btn-bb-outline btn-bb-sm w-100" href="index.html">Back to Home</a>
+</div>
+</div>
+</div>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/forms.js"></script>
+<script>
+      function bbFmt(n) { return 'Rs. ' + Number(n).toLocaleString(); }
+
+      function renderCheckoutEligible() {
+        var container = document.getElementById('checkoutEligibleCoupons');
+        var note = document.getElementById('checkoutLockedCouponsNote');
+        if (!container || !window.BakerzPromos || !window.BakerzCart) return;
+        var ORDER = ['SWEET10', 'BAKERZ20', 'FREESHIP', 'WEEKEND5', 'SWEETBITE', 'DELIGHT100', 'CRUMB200', 'FESTIVE300', 'FEAST400', 'SLICE15', 'TEA500', 'BULK12', 'MEGA25', 'GRAND1000'];
+        var summary = BakerzCart.getSummary();
+        var eligible = [];
+        var locked = 0;
+        ORDER.forEach(function (code) {
+          var p = BakerzPromos[code];
+          if (!p) return;
+          if (summary.subtotal >= p.min) eligible.push(code); else locked++;
+        });
+        container.innerHTML = eligible.map(function (code) {
+          var p = BakerzPromos[code];
+          var active = code === summary.promo;
+          return '<button type="button" class="btn btn-bb btn-bb-sm ' + (active ? 'btn-bb-green' : 'btn-bb-outline') + '"' + (active ? ' disabled' : '') + ' data-checkout-coupon="' + code + '" title="' + p.desc + '">' +
+            (active ? '<i class="bi bi-check-circle-fill me-1"></i>' : '') + code + ' · ' + p.label + '</button>';
+        }).join('');
+        if (!eligible.length) container.innerHTML = '<span class="small text-muted">No coupons available for this basket yet.</span>';
+        if (note) {
+          note.textContent = locked ? locked + ' more coupon' + (locked === 1 ? '' : 's') + ' unlock at higher basket values — see the Offers page.' : '';
+        }
+      }
+
+      function renderCheckoutTotals() {
+        var summary = BakerzCart.getSummary();
+        var calcContainer = document.getElementById('checkoutSummaryCalculation');
+        if (calcContainer) {
+          calcContainer.innerHTML = `
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Subtotal:</span>
+              <span>${bbFmt(summary.subtotal)}</span>
+            </div>
+            ${summary.discount > 0 ? `
+              <div class="d-flex justify-content-between mb-1 text-success">
+                <span>Voucher Discount (${BakerzCart.escapeHtml(summary.promo)}):</span>
+                <span>- ${bbFmt(summary.discount)}</span>
+              </div>
+            ` : ''}
+            <div class="d-flex justify-content-between mb-2">
+              <span class="text-muted">Delivery:</span>
+              <span>${summary.deliveryFee === 0 ? '<span class="badge bg-success">FREE</span>' : bbFmt(summary.deliveryFee)}</span>
+            </div>
+            <div class="border-top pt-2 d-flex justify-content-between align-items-center">
+              <span class="fw-bold brand-font fs-5">Final Total:</span>
+              <span class="fw-bold brand-font text-danger fs-4">${bbFmt(summary.total)}</span>
+            </div>
+          `;
+        }
+        renderCheckoutEligible();
+      }
+
+      function syncCheckoutPromoFeedback() {
+        var feedback = document.getElementById('checkoutPromoInputFeedback');
+        if (!feedback) return;
+        var input = document.getElementById('checkoutPromoInput');
+        var summary = BakerzCart.getSummary();
+        if (input && document.activeElement !== input) input.value = summary.promo;
+        var def = window.BakerzPromos && BakerzPromos[summary.promo];
+        if (def && summary.subtotal < def.min) {
+          feedback.textContent = summary.promo + ' is saved but inactive — it needs a basket of ' + bbFmt(def.min) + '.';
+          feedback.className = 'small mt-1 text-danger';
+        } else if (def) {
+          feedback.textContent = 'Coupon ' + summary.promo + ' is applied.';
+          feedback.className = 'small mt-1 text-success';
+        } else {
+          feedback.textContent = '';
+          feedback.className = 'small mt-1';
+        }
+      }
+
+      function applyCheckoutPromo() {
+        var input = document.getElementById('checkoutPromoInput');
+        input.value = input.value.trim().toUpperCase();
+        BakerzCart.applyPromo('checkoutPromoInput');
+        renderCheckoutTotals();
+      }
+
+      function removeCheckoutPromo() {
+        BakerzCart.removePromo('checkoutPromoInput');
+        renderCheckoutTotals();
+      }
+
+      function renderCheckoutItems() {
+        const items = BakerzCart.getItems();
+        const itemsList = document.getElementById('checkoutItemsList');
+        if (!itemsList) return;
+
+        if (items.length === 0) {
+          itemsList.innerHTML = '<div class="text-center py-4 text-muted">Your basket is empty. Please add items from the menu first.</div>';
+          return;
+        }
+
+        const escape = BakerzCart.escapeHtml || (s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'));
+        let html = '';
+        items.forEach(item => {
+          html += `
+            <div class="d-flex justify-content-between align-items-center mb-2 pb-2 border-bottom">
+              <div>
+                <span class="fw-bold">${item.quantity}x ${escape(item.name)}</span>
+                ${item.notes ? `<div class="small text-muted font-monospace" style="font-size: 0.75rem;">${escape(item.notes)}</div>` : ''}
+              </div>
+              <div class="fw-bold text-danger">Rs. ${(item.price * item.quantity).toLocaleString()}</div>
+            </div>
+          `;
+        });
+        itemsList.innerHTML = html;
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        renderCheckoutItems();
+        renderCheckoutTotals();
+        syncCheckoutPromoFeedback();
+
+        const chips = document.getElementById('checkoutEligibleCoupons');
+        if (chips) {
+          chips.addEventListener('click', function (e) {
+            const btn = e.target.closest('[data-checkout-coupon]');
+            if (!btn) return;
+            BakerzCart.setPromo(btn.getAttribute('data-checkout-coupon'));
+            renderCheckoutTotals();
+            syncCheckoutPromoFeedback();
+            if (window.BakerzToasts) {
+              window.BakerzToasts.show(btn.getAttribute('data-checkout-coupon') + ' applied!', 'success', '🎉');
+            }
+          });
+        }
+
+        window.addEventListener('bakerz:cart-updated', function () {
+          window.requestAnimationFrame(function () {
+            renderCheckoutItems();
+            renderCheckoutTotals();
+            syncCheckoutPromoFeedback();
+          });
+        });
+      });
+    </script>
+<script src="js/site-features.js"></script>
+</body>
+</html>
